@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans KR", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Sans KR", sans-serif;
+  
+  --color-brand-primary: #0cefd3;
+  --color-brand-cream: #F9FBFB;
+  --color-brand-warm-black: #1A1C1C;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-cream text-brand-warm-black font-sans min-h-screen;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  h1, h2, h3 {
+    @apply font-sans font-bold;
+  }
+}
+
+/* Custom scrollbar for better aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #0cefd344;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0cefd388;
+}
+
+.card-shadow {
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.05);
+}
